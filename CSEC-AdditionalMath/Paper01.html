@@ -150,34 +150,13 @@
       </blockquote>
     </div>
 
-    <div style="
-                background: cyan;
-                border-left: 4px solid darkblue;
-                padding: 15px;
-                margin: 20px 0;
-                border-radius: 4px;
-                font-size: 18px;
-                color: black;
-                display: flex;
-                align-items: center;
-                gap: 10px;
-            ">
-      <span style="font-size: 25px;">⚠️</span>
-      <span>
-        <strong>Page Update Notice:</strong>
-        This webpage is still being developed. Questions and answers are added regularly. Please check back for updates.
-      </span>
-    </div>
-
     <!-- Introduction -->
     <div class="w3-container" id="welcome" style="margin-top: 50px">
       <h2>Welcome to Our Site</h2>
       <p>
         <span id="greetings"></span> <br>
         I greet you this day,
-        <script>
-          document.write(Date() + ".");
-        </script>
+        <span id="user-datetime"></span>
         <br>
         These are the solutions to the CSEC Additional Mathematics Paper 01 questions. <br>
         Please review the Formulas, rules/laws, and theorems on the website for each topic as applicable. <br>
@@ -252,8 +231,25 @@
     <!-- Formula Sheet -->
     <div class="w3-container w3-padding-32" id="formulaSheet">
       <div class="w3-row-padding">
-        <h5>Formula Sheet: List of Formulae</h5>
-        <object data="CSECAdditionalMathematicsFormulaSheet-AdditionalMathematics.pdf" width="1200" height="700">
+        <h5>CSEC Additional Mathematics Formula Sheet (List of Formulae)</h5>
+        <p>
+          View the official CSEC Additional Mathematics formula sheet below or
+          <a href="CSECAdditionalMathematicsFormulaSheet-AdditionalMathematics.pdf" target="_blank"
+            rel="noopener noreferrer">
+            open the PDF in a new tab
+          </a>
+        </p>
+
+        <object data="CSECAdditionalMathematicsFormulaSheet-AdditionalMathematics.pdf" type="application/pdf"
+          aria-label="CSEC Additional Mathematics Formula Sheet PDF"
+          style="width: 100%; max-width: 100%; height: 75vh; min-height: 480px; border: 1px solid #ccc;">
+          <p>
+            Inline PDF preview is not supported on this device.
+            <a href="CSECAdditionalMathematicsFormulaSheet-AdditionalMathematics.pdf" target="_blank"
+              rel="noopener noreferrer">
+              Download or view the CSEC Additional Mathematics Formula Sheet (PDF)
+            </a>.
+          </p>
         </object>
       </div>
     </div>
@@ -495,7 +491,7 @@
           f(x) = x(2 + x) \\[3ex]
           x(2 + x) = 0 \\[3ex]
           x = 0 \text{ or } 2 + x = 0 \quad[\text{Zero Product Property}] \\[3ex]
-          x = = 0 \text{ or } x = -2 \\[3ex]
+          x = 0 \text{ or } x = -2 \\[3ex]
           $
           Options $(A)$ and $(C)$ are eliminated. <br>
           Options $(B)$ and $(D)$ remain.
@@ -509,6 +505,1817 @@
           This shows that the parabola (graph of a quadratic function) has a minimum value. <br>
           Options $(D)$ is eliminated. <br>
           Options $(B)$ is the answer.
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (7.) <b>Rational Inequalities:</b> The set of values of $x$ for which $\dfrac{2x - 1}{x - 1} \ge 0$ is
+        <br><br>
+        $
+        (A)\;\; x \gt 1 \\[3ex]
+        (B)\;\;x \ge -\dfrac{1}{2} \\[3ex]
+        (C)\;\; x \le \dfrac{1}{2} \text{ or } x \gt 1 \\[5ex]
+        (D)\;\; x \ge -\dfrac{1}{2} \text{ and } x \ge 1 \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-7')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-7">
+          <br>
+          $
+          \underline{\text{Critical Points}} \\[3ex]
+          \text{Numerator: } 2x - 1 = 0 \\[3ex]
+          2x = 1 \\[3ex]
+          x = \dfrac{1}{2} \\[5ex]
+          \dfrac{1}{2} \ge 0 \quad[\text{Included in the solution because of } \ge] \\[5ex]
+
+          \text{Denominator: } x - 1 = 0 \\[3ex]
+          x = 1 \quad[\text{Excluded from the solution because it is excluded from the domain}] \\[5ex]
+
+          \underline{\text{Test Intervals}} \\[3ex]
+          x \lt \dfrac{1}{2} \\[5ex]
+          \dfrac{1}{2} \lt x \lt 1 \\[5ex]
+          x \gt 1 \\[3ex]
+          $
+          <table class="w3-center">
+            <caption>$\dfrac{2x - 1}{x - 1} \ge 0$</caption>
+            <tr>
+              <th style="width: 25%;">
+                Test Intervals:
+                <br><br>
+                Let:
+              </th>
+              <th style="width: 25%;">
+                $x \lt \dfrac{1}{2}$
+                <br><br>
+                $x = 0$
+              </th>
+              <th style="width: 25%;">
+                $\dfrac{1}{2} \lt x \lt 1$
+                <br><br>
+                $x = \dfrac{3}{4}$
+              </th>
+              <th style="width: 25%;">
+                $x \gt 1$
+                <br><br>
+                $x = 2$
+              </th>
+            </tr>
+            <tr>
+              <td>$2x - 1$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>$x - 1$</td>
+              <td>$-$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>$\dfrac{2x - 1}{x - 1}$</td>
+              <td>$+$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>Satisfies $\ge 0$</td>
+              <td>Yes</td>
+              <td>No</td>
+              <td>Yes</td>
+            </tr>
+          </table>
+          <br>
+          $
+          \therefore \text{ The solution is: } x \le \dfrac{1}{2} \text{ or } x \gt 1
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (8.) <b>Polynomial Inequalities:</b> The set of values of $x$ for which $3x^2 + 5x \lt 2$ is
+        <br><br>
+        $
+        (A)\;\; x \gt -2 \\[3ex]
+        (B)\;\; x \gt -\dfrac{1}{3} \\[5ex]
+        (C)\;\; -\dfrac{3}{5} \lt x \lt 0 \\[5ex]
+        (D)\;\; -2 \lt x \lt \dfrac{1}{3} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-8')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-8">
+          <br>
+          $
+          3x^2 + 5x \lt 2 \\[3ex]
+          3x^2 + 5x - 2 \lt 0 \\[5ex]
+
+          \underline{\text{Critical Points}} \\[3ex]
+          3x^2 + 5x - 2 = 0 \\[3ex]
+          ..................................... \\[3ex]
+          3x^2 \times -2 = -6x^2 \\[3ex]
+          \text{Factors are: } 6x \text{ and } -x \\[3ex]
+          ..................................... \\[3ex]
+          3x^2 + 6x - x - 2 = 0 \\[3ex]
+          3x(x + 2) - 1(x + 2) = 0 \\[3ex]
+          (x + 2)(3x - 1) = 0 \\[3ex]
+          x + 2 = 0 \text{ or } 3x - 1 = 0 \quad[\text{Zero Product Property}] \\[3ex]
+          x = -2 \text{ or } 3x = 1 \\[3ex]
+          \hspace{3.5em} \text{ or } x = \dfrac{1}{3} \\[5ex]
+
+          \underline{\text{Test Intervals}} \\[3ex]
+          x \lt -2 \\[3ex]
+          -2 \lt x \lt \dfrac{1}{3} \\[5ex]
+          x \gt \dfrac{1}{3} \\[5ex]
+          $
+          <table class="w3-center">
+            <caption>$3x^2 + 5x - 2 \lt 0$</caption>
+            <tr>
+              <th style="width: 25%;">
+                Test Intervals:
+                <br><br>
+                Let:
+              </th>
+              <th style="width: 25%;">
+                $x \lt -2$
+                <br><br>
+                $x = -3$
+              </th>
+              <th style="width: 25%;">
+                $-2 \lt x \lt \dfrac{1}{3}$
+                <br><br>
+                $x = 0$
+              </th>
+              <th style="width: 25%;">
+                $x \gt \dfrac{1}{3}$
+                <br><br>
+                $x = 1$
+              </th>
+            </tr>
+            <tr>
+              <td>$x + 2$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>$3x - 1$</td>
+              <td>$-$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>$(x + 2)(3x - 1)$</td>
+              <td>$+$</td>
+              <td>$-$</td>
+              <td>$+$</td>
+            </tr>
+            <tr>
+              <td>Satisfies $\lt 0$</td>
+              <td>No</td>
+              <td>Yes</td>
+              <td>No</td>
+            </tr>
+          </table>
+          <br>
+          $
+          \therefore \text{ The solution is: } -2 \lt x \lt \dfrac{1}{3}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (9.) <b>Radical Expressions:</b> The expression $\dfrac{\sqrt{5} - 1}{1 + \sqrt{5}}$ when simplified is equal to
+        <br><br>
+        $
+        (A)\;\; \dfrac{1}{3}(3 - \sqrt{5}) \\[5ex]
+        (B)\;\; \dfrac{1}{2}(\sqrt{5} - 3) \\[5ex]
+        (C)\;\; \dfrac{1}{3}(\sqrt{5} - 3) \\[5ex]
+        (D)\;\; \dfrac{1}{2}(3 - \sqrt{5}) \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-9')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-9">
+          <br>
+          $
+          \dfrac{\sqrt{5} - 1}{1 + \sqrt{5}} \\[5ex]
+          = \dfrac{\sqrt{5} - 1}{1 + \sqrt{5}} \times \dfrac{1 - \sqrt{5}}{1 - \sqrt{5}} \\[5ex]
+          = \dfrac{\sqrt{5} - 5 - 1 + \sqrt{5}}{1^2 - (\sqrt{5})^2} \\[5ex]
+          = \dfrac{2\sqrt{5} - 6}{1 - 5} \\[5ex]
+          = \dfrac{2(\sqrt{5} - 3)}{-4} \\[5ex]
+          = -\dfrac{(\sqrt{5} - 3)}{2} \\[5ex]
+          = \dfrac{-\sqrt{5} + 3}{2} \\[5ex]
+          = \dfrac{3 -\sqrt{5}}{2} \\[5ex]
+          = \dfrac{1}{2}(3 - \sqrt{5})
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (10.) <b>Exponential Expressions:</b> $\dfrac{2^{-1}}{8^{\dfrac{1}{3}}}$ simplifies to
+        <br><br>
+        $
+        (A)\;\; \dfrac{1}{4} \\[5ex]
+        (B)\;\; \dfrac{1}{2} \\[5ex]
+        (C)\;\; \sqrt{2} \\[3ex]
+        (D)\;\; \dfrac{1}{\sqrt{2}} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-10')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-10">
+          <br>
+          $
+          \dfrac{2^{-1}}{8^{\dfrac{1}{3}}} \\[5ex]
+          ............................................. \\[3ex]
+          8^{\dfrac{1}{3}} \\[5ex]
+          = 2^{3 \times {\dfrac{1}{3}}} \\[7ex]
+          = 2^1 \\[3ex]
+          ............................................. \\[3ex]
+          = \dfrac{2^{-1}}{2^1} \\[6ex]
+          = 2^{-1 - 1} \quad[\text{Law 2 Exp}] \\[3ex]
+          = 2^{-2} \\[5ex]
+          = \dfrac{1}{2^2} \quad[\text{Law 6 Exp}] \\[5ex]
+          = \dfrac{1}{4}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (11.) <b>Logarithmic Expressions:</b> Given that $\log_p{X} = 6$ and $\log_p{Y} = 4$, the value of
+        $\log_p{\left[\dfrac{X}{Y}\right]}$ is
+        <br><br>
+        $
+        (A)\;\; 2 \\[3ex]
+        (B)\;\; 10 \\[3ex]
+        (C)\;\; \log_p{2} \\[3ex]
+        (D)\;\; \dfrac{\log_p{6}}{\log_p{4}} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-11')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-11">
+          <br>
+          $
+          \log_p{\left[\dfrac{X}{Y}\right]} \\[5ex]
+          = \log_p{X} - \log_p{Y} \quad[\text{Law 2 Log}] \\[3ex]
+          = 6 - 4 \\[3ex]
+          = 2
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (12.) <b>Exponential Equations:</b> If $8^{2x - 1} = 32^{x + 1}$, then $x = $
+        <br><br>
+        $
+        (A)\;\; -5 \\[3ex]
+        (B)\;\; 2 \\[3ex]
+        (C)\;\; 5 \\[3ex]
+        (D)\;\; 8 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-12')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-12">
+          <br>
+          $
+          8^{2x - 1} = 32^{x + 1} \\[5ex]
+          2^{3(2x - 1)} = 2^{5(x + 1)} \\[5ex]
+          2^{6x - 3} = 2^{5x + 5} \quad[\text{Law 5 Exp}] \\[5ex]
+          \text{same base; equate exponents} \\[3ex]
+          6x - 3 = 5x + 5 \\[3ex]
+          6x - 5x = 5 + 3 \\[3ex]
+          x = 8 \\[3ex]
+          $
+          <u>Check</u> (If you have the time) <br>
+          <table class="w3-center">
+            <caption>$x = 8$</caption>
+            <tr>
+              <th style="width: 50%;">LHS</th>
+              <th style="width: 50%;">RHS</th>
+            </tr>
+            <tr>
+              <td>
+                $
+                8^{2x - 1} \\[3ex]
+                8^{2(8) - 1} \\[3ex]
+                = 8^{16 - 1} \\[3ex]
+                = 8^{15} \\[3ex]
+                = (2^3)^{15} \\[3ex]
+                = 2^{3 \times 15} \quad[\text{Law 5 Exp}] \\[3ex]
+                = 2^{45}
+                $
+              </td>
+              <td>
+                $
+                32^{x + 1} \\[3ex]
+                32^{8 + 1} \\[3ex]
+                = 32^{9} \\[3ex]
+                = (2^5)^9 \\[3ex]
+                = 2^{5 \times 9} \quad[\text{Law 5 Exp}] \\[3ex]
+                = 2^{45}
+                $
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (13.) <b>Geometric Sequences:</b> In a geometric progression, the fifth term is 45 and the seventh term is 5.
+        <br>
+        The SIXTH term is
+        <br><br>
+        $
+        (A)\;\; 9 \\[3ex]
+        (B)\;\; 15 \\[3ex]
+        (C)\;\; 25 \\[3ex]
+        (D)\;\; 40 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-13')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-13">
+          <br>
+          $
+          \text{Let the terms of the geometric progression be:} \\[3ex]
+          \text{1st, 2nd, 3rd, 4th, 5th, 6th, 7th, ...} \\[3ex]
+          \dfrac{6th}{5th} = \dfrac{7th}{6th} \quad[\text{common ratio}] \\[5ex]
+
+          \text{1st, 2nd, 3rd, 4th, 45, 6th, 5, ...} \\[3ex]
+          \dfrac{6th}{45} = \dfrac{5}{6th} \\[5ex]
+          6th \times 6th = 45 \times 5 \\[3ex]
+          6th^2 = 45 \times 5 \\[3ex]
+          6th = \sqrt{45 \times 5} \\[3ex]
+          = \sqrt{9 \times 5 \times 5} \\[3ex]
+          = 3 \times 5 \\[3ex]
+          = 15
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (14.) <b>Geometric Sequences:</b> The $nth$ term of the series $128 + 64 + 32 + ...$ is
+        <br><br>
+        $
+        (A)\;\; 64^{n - 1} \\[3ex]
+        (B)\;\; 128 \times 2^n \\[3ex]
+        (C)\;\; 256 \times 2^{-n} \\[3ex]
+        (D)\;\; 128 - 2n \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-14')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-14">
+          <br>
+          $
+          128 + 64 + 32 + ... \\[3ex]
+          \dfrac{64}{128} = \dfrac{32}{64} = \dfrac{1}{2} \quad[\text{common ratio}] \\[5ex]
+          \text{This verifies a Geometric Sequence (GS)} \\[3ex]
+          GS_n = ar^{n - 1} \quad[\text{nth term of a GS}] \\[3ex]
+          \text{where} \\[3ex]
+          a = \text{first term} = 128 \\[3ex]
+          r = \text{common ratio} = \dfrac{1}{2} \\[5ex]
+          n = \text{number of terms} \\[5ex]
+          \implies \\[3ex]
+          GS_n = 128\left(\dfrac{1}{2}\right)^{n - 1} \\[5ex]
+          = 128 \times \dfrac{1^{n - 1}}{2^{n - 1}} \quad[\text{Law 5 Exp}] \\[5ex]
+          = 128 \times \dfrac{1}{2^{n - 1}} \\[5ex]
+          = 128 \times 2^{-(n - 1)} \quad[\text{Law 6 Exp}] \\[5ex]
+          = 2^7 \times 2^{-n + 1} \\[3ex]
+          = 2^7 \times 2^{-n} \times 2^1 \quad[\text{Law 1 Exp}] \\[3ex]
+          = 2^{7 + 1} \times 2^{-n} \quad[\text{Law 1 Exp}] \\[3ex]
+          = 2^8 \times 2^{-n} \\[3ex]
+          = 256 \times 2^{-n}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (15.) <b>Geometric Sequences:</b> The expression $\sum\limits_{r = 1}^{5} (-1)^r (3)^{r + 1}$ =
+        <br><br>
+        $
+        (A)\;\; 1089 \\[3ex]
+        (B)\;\; 729 \\[3ex]
+        (C)\;\; -183 \\[3ex]
+        (D)\;\; -549 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-15')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-15">
+          <br>
+          <b>1st Approach: Determining Each Term: Long Approach</b>
+          <br><br>
+          <table>
+            <caption>$\sum\limits_{r = 1}^{5} (-1)^r (3)^{r + 1}$</caption>
+            <tr>
+              <th style="width: 20%;">Terms</th>
+              <th style="width: 80%;">$rth$ term</th>
+            </tr>
+            <tr>
+              <td>$r = 1$</td>
+              <td>
+                $
+                (-1)^{1} (3)^{1 + 1} \\[3ex]
+                -1 \times 3^2 \\[3ex]
+                -1 \times 9 \\[3ex]
+                -9
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 2$</td>
+              <td>
+                $
+                (-1)^{2} (3)^{2 + 1} \\[3ex]
+                1 \times 3^3 \\[3ex]
+                1 \times 27 \\[3ex]
+                27
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 3$</td>
+              <td>
+                $
+                (-1)^{3} (3)^{3 + 1} \\[3ex]
+                -1 \times 3^4 \\[3ex]
+                -1 \times 81 \\[3ex]
+                -81
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 4$</td>
+              <td>
+                $
+                (-1)^{4} (3)^{4 + 1} \\[3ex]
+                1 \times 3^5 \\[3ex]
+                1 \times 243 \\[3ex]
+                243
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 5$</td>
+              <td>
+                $
+                (-1)^{5} (3)^{5 + 1} \\[3ex]
+                -1 \times 3^6 \\[3ex]
+                -1 \times 729 \\[3ex]
+                -729
+                $
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                $
+                \text{Sum} = -9 + 27 + (-81) + 243 + (-729) \\[3ex]
+                = -9 + 27 - 81 + 243 - 729 \\[3ex]
+                = -549
+                $
+              </td>
+            </tr>
+          </table>
+          <br>
+          <i>
+            <b>Student:</b> SamDom For Peace <br>
+            <b>Teacher:</b> What's good? <br>
+            Talk to me <br>
+            <b>Student:</b> What if we were asked to find the sum of the sequence up to the 120th term? <br>
+            Would you calculate each term and add the terms? <br>
+            <b>Teacher:</b> Good question. <br>
+            We can find only the first three terms to determine the kind of sequence. <br>
+            When we find out that it is a geometric sequence, we can find the first term and common ratio. <br>
+            Then, we use the formula for the sum of terms of a geometric sequence. <br>
+            Alternatively, we can express the sequence in the form of the $nth$ term of a geometric sequence <br>
+            Then, we shall determine the first term and the common ratio <br>
+            We can then use the formula for the sum of the terms.
+          </i>
+          <br><br>
+          <b>2nd Approach: Determining Some Terms: Better Approach</b>
+          <br><br>
+          <table>
+            <caption>$\sum\limits_{r = 1}^{5} (-1)^r (3)^{r + 1}$</caption>
+            <tr>
+              <th style="width: 20%;">Terms</th>
+              <th style="width: 80%;">$rth$ term</th>
+            </tr>
+            <tr>
+              <td>$r = 1$</td>
+              <td>
+                $
+                (-1)^{1} (3)^{1 + 1} \\[3ex]
+                -1 \times 3^2 \\[3ex]
+                -1 \times 9 \\[3ex]
+                -9
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 2$</td>
+              <td>
+                $
+                (-1)^{2} (3)^{2 + 1} \\[3ex]
+                1 \times 3^3 \\[3ex]
+                1 \times 27 \\[3ex]
+                27
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$r = 3$</td>
+              <td>
+                $
+                (-1)^{3} (3)^{3 + 1} \\[3ex]
+                -1 \times 3^4 \\[3ex]
+                -1 \times 81 \\[3ex]
+                -81
+                $
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                $
+                \text{Sequence: } -9, 27, -81 \\[3ex]
+                \text{common ratio, } r_c = \dfrac{27}{-9} = \dfrac{-81}{27} = -3 \quad
+                [\text{indicates a Geometric Sequence, GS}] \\[5ex]
+                \text{first term, } a = -9 \\[3ex]
+
+                \sum\limits_{r = 1}^{5} (-1)^r (3)^{r + 1} \\[5ex]
+                n = 5 \\[3ex]
+                \text{Sum of $n$ terms of a GS, } SGS_n = \dfrac{a(1 - r_c^n)}{1 - r_c} \quad[r_c \ne 1] \\[5ex]
+                = \dfrac{-9 \times [1 - (-3)^5]}{1 - (-3)} \\[5ex]
+                = \dfrac{-9 \times [1 - (-243)]}{1 + 3} \\[5ex]
+                = \dfrac{-9(1 + 243)}{4} \\[5ex]
+                = \dfrac{-9(244)}{4} \\[5ex]
+                = -9(61) \\[3ex]
+                = -549
+                $
+              </td>
+            </tr>
+          </table>
+          <br>
+          <b>3rd Approach: Expressing as an $nth$ Term</b>
+          <br><br>
+          $
+          \underline{\text{Geometric Sequence}} \\[3ex]
+          GS_n = ar^{n - 1} \quad[nth\text{ term}] \\[5ex]
+
+          (-1)^r (3)^{r + 1} \\[3ex]
+          = (-1)^r \times 3^r \times 3^1 \quad[\text{Law 1 Exp}] \\[3ex]
+          = (-1 \times 3)^r \times 3 \quad[\text{Law 5 Exp}] \\[3ex]
+          = (-3)^r \times 3 \\[3ex]
+          = \dfrac{(-3)^r}{-3} \times 3 \times -3 \\[5ex]
+          = (-3)^{r - 1} \times -9 \quad[\text{Law 5 Exp}] \\[5ex]
+          = -9 \times (-3)^{r - 1} \quad[\text{expressed term}] \\[5ex]
+
+          \text{Compared to the $nth$ term of a Geometric Sequence} \\[3ex]
+          GS_n = a \times r_c^{n - 1} \quad[nth\text{ term}] \\[5ex]
+          \implies \\[3ex]
+          \text{first term, } a = -9 \\[3ex]
+          \text{common ratio, } r_c = -3 \\[3ex]
+          \text{number of terms, } n = r \quad[\text{The $n$ in the $nth$ term is the $r$ in the expressed term}]
+          \\[3ex]
+          \sum\limits_{r = 1}^{5} (-1)^r (3)^{r + 1} \\[5ex]
+          n = 5 \\[3ex]
+          \text{Sum of $n$ terms of a GS, } SGS_n = \dfrac{a(1 - r_c^n)}{1 - r_c} \quad[r_c \ne 1] \\[5ex]
+          = \dfrac{-9 \times [1 - (-3)^5]}{1 - (-3)} \\[5ex]
+          = \dfrac{-9 \times [1 - (-243)]}{1 + 3} \\[5ex]
+          = \dfrac{-9(1 + 243)}{4} \\[5ex]
+          = \dfrac{-9(244)}{4} \\[5ex]
+          = -9(61) \\[3ex]
+          = -549
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (16.) <b>Linear Functions:</b> The line through the points $Q(h, 2)$ and $R(4, 8)$ is parallel to the line with
+        equation $2x + y - 10 = 0$. <br>
+        The value of $h$ is
+        <br><br>
+        $
+        (A)\;\; -7 \\[3ex]
+        (B)\;\; 2 \\[3ex]
+        (C)\;\; 1 \\[3ex]
+        (D)\;\; 7 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-16')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-16">
+          <br>
+          $
+          \underline{\text{Line 1}} \\[3ex]
+          \text{Point 1: } Q(h, 2) \hspace{5em} \text{Point 2: } R(4, 8) \\[3ex]
+          x_1 = h \hspace{9em} x_2 = 4 \\[3ex]
+          y_1 = 2 \hspace{9em} y_2 = 8 \\[5ex]
+
+          \text{slope, } m_1 = \dfrac{y_2 - y_1}{x_2 - x_1} \\[5ex]
+          = \dfrac{8 - 2}{4 - h} \\[5ex]
+          = \dfrac{6}{4 - h} \\[5ex]
+
+          \underline{\text{Line 2}} \\[3ex]
+          2x + y - 10 = 0 \\[3ex]
+          y = -2x + 10 \\[3ex]
+          \text{Compared to the Slope – Intercept Form of a Straight Line:} \\[3ex]
+          \text{slope, } m_2 = -2 \\[5ex]
+
+          m_2 = m_1 \quad[\text{Parallel lines have the same slope}] \\[3ex]
+          -2 = \dfrac{6}{4 - h} \\[5ex]
+          -2(4 - h) = 6 \\[3ex]
+          -8 + 2h = 6 \\[3ex]
+          2h = 6 + 8 \\[3ex]
+          2h = 14 \\[3ex]
+          h = \dfrac{14}{2} \\[5ex]
+          h = 7
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (17.) <b>Coordinate Geometry:</b> The point $(2, 3)$ is at one end of a diameter of a circle whose equation is
+        $x^2 + y^2 - 10x + 2y + 1 = 0$. <br>
+        The coordinates of the point on the other end of the diameter are
+        <br><br>
+        $
+        (A)\;\; (8, -1) \\[3ex]
+        (B)\;\; (8, -5) \\[3ex]
+        (C)\;\; (-12, -1) \\[3ex]
+        (D)\;\; (-12, -5) \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-17')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-17">
+          <br>
+          Let us convert from the General Form to the Standard Form so we can find the centre of the circle
+          <br><br>
+          $
+          x^2 + y^2 - 10x + 2y + 1 = 0 \quad[\text{From General Form}] \\[3ex]
+          x^2 - 10x + y^2 + 2y = -1 \\[3ex]
+          .............................................. \\[3ex]
+          \underline{\text{Completing the Square Method}} \\[3ex]
+          \text{coefficient of } x = -10 \\[3ex]
+          \text{half of it} = \dfrac{1}{2} \times -10 = -5 \\[5ex]
+          \text{square it} = (-5)^2 \\[5ex]
+
+          \text{coefficient of } y = 2 \\[3ex]
+          \text{half of it} = \dfrac{1}{2} \times 2 = 1 \\[5ex]
+          \text{square it} = (1)^2 \\[3ex]
+          .............................................. \\[3ex]
+          x^2 - 10x + (-5)^2 + y^2 + 2y + (1)^2 = -1 + (-5)^2 + (1)^2 \\[3ex]
+          (x - 5)^2 + (y + 1)^2 = -1 + 25 + 1 \\[3ex]
+          (x - 5)^2 + (y + 1)^2 = 5^2 \quad[\text{To Standard Form}] \\[3ex]
+          \text{Centre} = (5, -1) \\[3ex]
+          $
+          The centre is the midpoint of the coordinates of the points on the opposite ends of the diameter
+          <br><br>
+          $
+          \text{Point 1: } (2, 3) \hspace{5em} \text{Point 2: } (x_2, y_2) \\[3ex]
+          x_1 = 2 \hspace{8em} x_2 = ? \\[3ex]
+          y_1 = 3 \hspace{8em} y_2 = ? \\[5ex]
+
+          \left(\dfrac{2 + x_2}{2}, \dfrac{3 + y_2}{2}\right) = (5, -1) \quad[\text{Midpoint is the Centre}] \\[5ex]
+          \dfrac{2 + x_2}{2} = 5 \hspace {12.5em} \dfrac{3 + y_2}{2} = -1 \\[5ex]
+          2 + x_2 = 5(2) \hspace{12em} 3 + y_2 = -1(2) \\[3ex]
+          x_2 = 10 - 2 \hspace{13em} y_2 = -2 - 3 \\[3ex]
+          x_2 = 8 \hspace{15em} y_2 = -5 \\[3ex]
+          (x_2, y_2) = (8, -5)
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (18.) <b>Coordinate Geometry:</b> The points of intersection of the line with equation
+        $y - x - 2 = 0$ and a circle with equation $x^2 + y^2 = 10$ are
+        <br><br>
+        $
+        (A)\;\; (3, 1) \text{ and } (-1, -3) \\[3ex]
+        (B)\;\; (3, -1) \text{ and } (1, -3) \\[3ex]
+        (C)\;\; (-3, -1) \text{ and } (-1, -3) \\[3ex]
+        (D)\;\; (-3, -1) \text{ and } (1, 3) \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-18')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-18">
+          <br>
+          $
+          y - x - 2 = 0 \quad...eqn.(1) \\[3ex]
+          x^2 + y^2 = 10 \quad...eqn.(2) \\[5ex]
+
+          \text{From } eqn.(1) \\[3ex]
+          y = x + 2 \quad...eqn.(3) \\[5ex]
+
+          \text{Substitute for $y$ in } eqn.(2) \\[3ex]
+          x^2 + (x + 2)^2 = 10 \\[3ex]
+          x^2 + (x + 2)(x + 2) = 10 \\[3ex]
+          x^2 + x^2 + 2x + 2x + 4 - 10 = 0 \\[3ex]
+          2x^2 + 4x - 6 = 0 \\[3ex]
+          2(x^2 + 2x - 3) = 0 \\[3ex]
+          x^2 + 2x - 3 = 0 \\[3ex]
+          (x + 3)(x - 1) = 0 \\[3ex]
+          x + 3 = 0 \text{ or } x - 1 = 0 \\[3ex]
+          x = -3 \text{ or } x = 1 \\[5ex]
+
+          \text{Substitute for $x$ in } eqn.(3) \\[3ex]
+          y = -3 + 2 \text{ or } y = 1 + 2 \\[3ex]
+          y = -1 \text{ or } y = 3 \\[5ex]
+
+          (x, y) = (-3, -1) \text{ and } (1, 3)
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (19.) <b>Vectors:</b> The vector $\boldsymbol{a}$ is given as $8i + 15j$. <br>
+        A unit vector parallel to vector $\boldsymbol{a}$ is
+        <br><br>
+        $
+        (A)\;\; 16i + 30j \\[3ex]
+        (B)\;\; 184i + 345j \\[3ex]
+        (C)\;\; \dfrac{1}{17}(8i + 15j) \\[5ex]
+        (D)\;\; \dfrac{7}{17}(8i + 15j) \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-19')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-19">
+          <br>
+          $
+          \vec{a} = 8i + 15j \\[3ex]
+          |a| = \sqrt{8^2 + 15^2} \\[3ex]
+          = \sqrt{64 + 225} \\[3ex]
+          = \sqrt{289} \\[3ex]
+          = 17 \\[5ex]
+
+          \hat{a} = \dfrac{\vec{a}}{|a|} \\[5ex]
+          = \dfrac{8i + 15j}{17} \\[5ex]
+          = \dfrac{1}{17}(8i + 15j)
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (20.) <b>Vectors:</b> The position vectors of $A$ and $B$ relative to an origin $O$ are
+        $\begin{bmatrix} 2 \\ 5 \end{bmatrix}$ and $\begin{bmatrix} 3 \\ -1 \end{bmatrix}$ respectively. <br>
+        The acute angle $AOB$ is given by
+        <br><br>
+        $
+        (A)\;\; \cos^{-1}\left[\dfrac{1}{\sqrt{290}}\right] \\[5ex]
+        (B)\;\; \cos^{-1}\left[\dfrac{11}{\sqrt{290}}\right] \\[5ex]
+        (C)\;\; \cos^{-1}\left[\dfrac{\sqrt{11}}{\sqrt{290}}\right] \\[5ex]
+        (D)\;\; \cos^{-1}\left[\dfrac{-1}{\sqrt{290}}\right] \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-20')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-20">
+          <br>
+          $
+          \mathbf{A} = \begin{bmatrix} 2 \\ 5 \end{bmatrix} = \langle 2, 5 \rangle \\[5ex]
+          \mathbf{B} = \begin{bmatrix} 3 \\ -1 \end{bmatrix} = \langle 3, -1 \rangle \\[5ex]
+
+          \mathbf{A} \cdot \mathbf{B} = (2 \cdot 3) + (5 \cdot -1) \\[3ex]
+          = 6 + (-5) \\[3ex]
+          = 1 \\[5ex]
+
+          |\mathbf{A}| = \sqrt{2^2 + 5^2} \\[3ex]
+          = \sqrt{4 + 25} \\[3ex]
+          = \sqrt{29} \\[5ex]
+
+          |\mathbf{B}| = \sqrt{3^2 + (-1)^2} \\[3ex]
+          = \sqrt{9 + 1} \\[3ex]
+          = \sqrt{10} \\[5ex]
+
+          \mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos\theta \quad
+          \theta \text{ is the angle between the vectors} \\[3ex]
+          \cos\theta = \dfrac{\mathbf{A} \cdot \mathbf{B}}{|\mathbf{A}||\mathbf{B}|} \\[5ex]
+          = \dfrac{1}{\sqrt{29} \cdot \sqrt{10}} \\[5ex]
+          = \dfrac{1}{\sqrt{29 \cdot 10}} \\[5ex]
+          = \dfrac{1}{\sqrt{290}} \\[5ex]
+          \theta = \cos^{-1}\left[\dfrac{1}{\sqrt{290}}\right]
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (21.) <b>Vectors:</b> The position vector of the point $P$ relative to an origin $O$ is given as
+        $p = 5i + 2j$ and the position vector of $Q$ relative to an origin $O$ is given as
+        $q = -4i + 10j$. <br>
+        Which of the following statements is true?
+        <br><br>
+        (A) $p$ and $q$ are parallel. <br>
+        (B) $p$ and $q$ are perpendicular. <br>
+        (C) The acute angle between $p$ and $q$ is 60&deg; <br>
+        (D) The acute angle between $p$ and $q$ is 45&deg;
+        <br><br>
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-21')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-21">
+          <br>
+          $
+          \vec{p} = 5i + 2j = \langle 5, 2 \rangle \\[3ex]
+          \vec{q} = -4i + 10j = \langle -4, 10 \rangle \\[5ex]
+
+          \vec{p} \cdot \vec{q} = 5(-4) + 2(10) \\[3ex]
+          = -20 + 20 \\[3ex]
+          = 0 \\[5ex]
+
+          \cos\theta = \dfrac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} \\[5ex]
+          = \dfrac{0}{|\vec{p}||\vec{q}|} \\[5ex]
+          = 0 \\[5ex]
+          \theta = \cos^{-1}(0) \\[3ex]
+          = 90^\circ \\[3ex]
+          $
+          $p$ and $q$ are perpendicular.
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (22.) <b>Trigonometry:</b> $\dfrac{4\pi}{5}$ radians, converted to degrees, is
+        <br><br>
+        $
+        (A)\;\; 72^\circ \\[3ex]
+        (B)\;\; 144^\circ \\[3ex]
+        (C)\;\; 180^\circ \\[3ex]
+        (D)\;\; 288^\circ \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-22')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-22">
+          <br>
+          $
+          \pi\text{ radians} = 180^\circ \\[3ex]
+          \dfrac{4\pi}{5} \text{ radians} = \dfrac{4 \times 180^\circ}{5} \\[5ex]
+          = 144^\circ
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (23.) <b>Trigonometry:</b> If $\sin\theta = \dfrac{5}{13}$ and &theta; is <b>obtuse</b>, then
+        $\tan\theta$ =
+        <br><br>
+        $
+        (A)\;\; \dfrac{12}{13} \\[5ex]
+        (B)\;\; \dfrac{5}{12} \\[5ex]
+        (C)\;\; \dfrac{-12}{13} \\[5ex]
+        (D)\;\; \dfrac{-5}{12} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-23')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-23">
+          <br>
+          $
+          \text{Assume that the obtuse angle relative to the horizontal} \\[3ex]
+          \text{Obtuse angle} \implies \text{2nd Quadrant: } 90^\circ \lt \theta \lt 180^\circ \\[3ex]
+          \sin\theta = \dfrac{opp}{hyp} = \dfrac{5}{13} \quad[\text{SOHCAHTOA}] \\[5ex]
+          opp = 5 \\[3ex]
+          hyp = 13 \\[5ex]
+
+          opp^2 + adj^2 = hyp^2 \quad[\text{Pythagorean Theorem}] \\[3ex]
+          5^2 + adj^2 = 13^2 \\[3ex]
+          adj^2 = 13^2 - 5^2 \\[3ex]
+          adj = -\sqrt{169 - 25} \\[3ex]
+          = -\sqrt{144} \\[3ex]
+          = -12 \quad[\text{2nd Quadrant}] \\[5ex]
+
+          \tan\theta = \dfrac{opp}{adj} \quad[\text{SOHCAHTOA}] \\[5ex]
+          = \dfrac{5}{-12} \\[5ex]
+          = -\dfrac{5}{12}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (24.) <b>Trigonometry:</b> <u>Item 24</u> refers to the following diagram of a semi-circle.
+        <br><br>
+        <img src="images/Paper01/MayJune2026/Questions/Number24.png" alt="Number 24">
+        <br><br>
+        If the area of the semi-circle is 32&pi;, what is the length of the arc connecting Points $A$ and $B$?
+        <br><br>
+        $
+        (A)\;\; 4\pi \\[3ex]
+        (B)\;\; 8\pi \\[3ex]
+        (C)\;\; 16\pi \\[3ex]
+        (D)\;\; 32\pi \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-24')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-24">
+          <br>
+          $
+          \underline{\text{Semi-Circle}} \\[3ex]
+          \text{Area} = \dfrac{\pi r^2}{2} = 32\pi \text{where $r$ is the radius} \\[5ex]
+          \dfrac{r^2}{2} = 32 \\[5ex]
+          r^2 = 2(32) \\[3ex]
+          r = \sqrt{64} \\[3ex]
+          r = 8\text{ units} \\[5ex]
+
+          \text{central angle, } \theta = 180^\circ \quad[\text{Angle on the Diameter: a straight line}] \\[3ex]
+          \text{Length of arc } \overset{\huge\frown}{AB} = \dfrac{\theta}{360} \times 2\pi r \\[5ex]
+          = \dfrac{180}{360} \times 2 \times \pi \times 8 \\[5ex]
+          = 8\pi
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (25.) <b>Trigonometric Graphs:</b> <u>Item 25</u> refers to the following graph.
+        <br><br>
+        <img src="images/Paper01/MayJune2026/Questions/Number25.png" alt="Number 25">
+        <br><br>
+        The graph shown above represents the function
+        <br><br>
+        $
+        (A)\;\; \cos x \\[3ex]
+        (B)\;\; \cos 2x \\[3ex]
+        (C)\;\; \dfrac{1}{2}\cos x \\[5ex]
+        (D)\;\; \cos\left(\dfrac{1}{2}x\right) \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-25')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-25">
+          <br>
+          $
+          \text{Base Point} = (0, 1) \\[3ex]
+          \text{At zero input, the output is a maximum} \quad[\text{Cosine Function}] \\[5ex]
+
+          \underline{\text{Based on the Graph:}} \\[3ex]
+          \text{Amplitude, } A = |-1| = 1 \\[3ex]
+          \text{Period, } T = \dfrac{2\pi}{|B|} = (\pi - 0) \quad
+          [\text{B is the multiplier that affects the period}] \\[5ex]
+          \dfrac{2\pi}{|B|} = \pi \\[5ex]
+          \dfrac{2}{|B|} = 1 \\[5ex]
+          |B| = 2 \\[5ex]
+
+          y = A\cos(Bx) \quad[\text{General Form of a Cosine Function}] \\[3ex]
+          y = 1 \times \cos(2 \times x) \\[3ex]
+          y = \cos(2x) \\[3ex]
+          $
+          <u>Check</u> <br>
+          <table>
+            <caption>$y = \cos(2x)$</caption>
+            <tr>
+              <th style="width: 36%;">$x$ (radians)</th>
+              <th style="width: 64%;">$y$</th>
+            </tr>
+            <tr>
+              <td colspan="2" class="w3-center">
+                $(x, y) = (0, 1), \left(\dfrac{\pi}{4}, 0\right), \left(\dfrac{\pi}{2}, -1\right), (\pi, 1)$
+              </td>
+            </tr>
+            <tr>
+              <td>$0$</td>
+              <td>
+                $
+                \cos(2 \times 0) \\[3ex]
+                \cos (0) \\[3ex]
+                1
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$\dfrac{\pi}{4}$</td>
+              <td>
+                $
+                \cos\left(2 \times \dfrac{\pi}{4}\right) \\[5ex]
+                \cos \left(\dfrac{\pi}{2}\right) \\[5ex]
+                0
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$\dfrac{\pi}{2}$</td>
+              <td>
+                $
+                \cos\left(2 \times \dfrac{\pi}{2}\right) \\[5ex]
+                \cos (\pi) \\[5ex]
+                -1
+                $
+              </td>
+            </tr>
+            <tr>
+              <td>$\pi$</td>
+              <td>
+                $
+                \cos(2 \times \pi) \\[3ex]
+                \cos (2\pi) \\[3ex]
+                1
+                $
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (26.) <b>Trigonometric Equations:</b> If $\pi \lt \theta \lt 2\pi$ and $2\cos\theta = \sqrt{3}$, then
+        $\theta$ is
+        <br><br>
+        $
+        (A)\;\; \dfrac{11\pi}{6} \\[5ex]
+        (B)\;\; \dfrac{5\pi}{3} \\[5ex]
+        (C)\;\; \dfrac{7\pi}{4} \\[5ex]
+        (D)\;\; \dfrac{3\pi}{2} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-26')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-26">
+          <br>
+          $
+          2\cos\theta = \sqrt{3} \\[3ex]
+          \cos\theta = \dfrac{\sqrt{3}}{2} \\[5ex]
+          \theta = \cos^{-1}\left(\dfrac{\sqrt{3}}{2}\right) \\[5ex]
+          \theta = 30^\circ \quad[\text{Unit Circle Trigonometry for Special Angles}] \\[5ex]
+
+          \underline{\text{Convert to degrees because it is easier to work with}} \\[3ex]
+          \pi \text{ radians} = 180^\circ \\[3ex]
+          2\pi \text{ radians} = 2 \times 180 = 360^\circ \\[3ex]
+          $
+          $180^\circ \lt \theta \lt 360^\circ$ implies the angle in the 3rd Quadrant or the 4th Quadrant <br>
+          But the cosine is negative in the 3rd quadrant, and positive in the 4th quadrant <br>
+          Hence, we shall only focus on the 4th quadrant
+          <br><br>
+          $
+          \cos\theta = \cos(360 - \theta) \quad[\text{4th Quadrant Trigonometry}] \\[3ex]
+          \cos 30^\circ = \cos(360 - 30) \\[3ex]
+          = \cos (330^\circ) \\[3ex]
+          = \dfrac{\sqrt{3}}{2} \\[5ex]
+
+          \underline{\text{Convert back to radians}} \\[3ex]
+          330^\circ = \dfrac{330^\circ \times \pi}{180^\circ} \\[5ex]
+          = \dfrac{11\pi}{6} \\[5ex]
+          $
+          <u>Check</u> <br>
+          <table>
+            <caption>$\theta = \dfrac{11\pi}{6}$</caption>
+            <tr>
+              <th style="width: 60%;">LHS</th>
+              <th style="width: 40%;">RHS</th>
+            </tr>
+            <tr>
+              <td>
+                $
+                2\cos\theta \\[3ex]
+                = 2 \times \cos\left(\dfrac{11\pi}{6}\right) \\[5ex]
+                = 2 \times 0.8660254038 \\[3ex]
+                = 1.732050808
+                $
+              </td>
+              <td>
+                $
+                \sqrt{3} = 1.732050808
+                $
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (27.) <b>Trigonometric Equations:</b> If $\sin(x + 20^\circ) = \cos x$, then the value of $x$ is
+        <br><br>
+        $
+        (A)\;\; 70^\circ \\[3ex]
+        (B)\;\; 60^\circ \\[3ex]
+        (C)\;\; 45^\circ \\[3ex]
+        (D)\;\; 35^\circ \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-27')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-27">
+          <br>
+          Because the options are acute angles and single values:
+          <br><br>
+          $
+          \sin(x + 20^\circ) = \cos x \\[3ex]
+          ....................................... \\[3ex]
+          \cos x = \sin(90 - x) \quad[\text{Cofunction Identity}] \\[3ex]
+          ....................................... \\[3ex]
+          \sin(x + 20^\circ) = \sin(90 - x) \\[3ex]
+          \text{same function; equate arguments} \\[3ex]
+          x + 20 = 90 - x \\[3ex]
+          x + x = 90 - 20 \\[3ex]
+          2x = 70 \\[3ex]
+          x = \dfrac{70}{2} \\[5ex]
+          x = 35^\circ
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (28.) <b>Trigonometric Equations:</b> The roots of the equation $6\sin^2 x + 7\sin x - 5 = 0$ are
+        <br><br>
+        $
+        (A)\;\; \dfrac{\pi}{6},\; \dfrac{5\pi}{6} \\[5ex]
+        (B)\;\;\dfrac{\pi}{6},\; \dfrac{7\pi}{6} \\[5ex]
+        (C)\;\; \dfrac{\pi}{6},\; \dfrac{9\pi}{6} \\[5ex]
+        (D)\;\; \dfrac{\pi}{6},\; \dfrac{11\pi}{6}\\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-28')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-28">
+          <br>
+          $
+          6\sin^2 x + 7\sin x - 5 = 0 \\[3ex]
+          \text{Let } \sin x = p \\[3ex]
+          6p^2 + 7p - 5 = 0 \\[3ex]
+          ......................................... \\[3ex]
+          6p^2 \times -5 = -30p^2 \\[3ex]
+          \text{Factors are: } -3p \text{ and } 10p \\[3ex]
+          ......................................... \\[3ex]
+          6p^2 - 3p + 10p - 5 = 0 \\[3ex]
+          3p(2p - 1) + 5(2p - 1) = 0 \\[3ex]
+          (2p - 1)(3p + 5) = 0 \\[3ex]
+          2p - 1 = 0 \text{ or } 3p + 5 = 0 \quad[\text{Zero-Product Property}] \\[3ex]
+          2p = 1 \text{ or } 3p = -5 \\[3ex]
+          p = \dfrac{1}{2} \text{ or } p = -\dfrac{5}{3} \\[5ex]
+
+          180^\circ = \pi\text{ radians} \\[5ex]
+
+          \text{Substitute back to get } x \\[3ex]
+          \text{When } p = \dfrac{1}{2} \\[5ex]
+          \sin x = \dfrac{1}{2} \\[5ex]
+          x = \sin^{-1}\left(\dfrac{1}{2}\right) \\[5ex]
+          x_1 = 30^\circ \quad[\text{first value of } x] \\[5ex]
+
+          x_2 = 180 - 30 \quad[\text{Second Quadrant Identity}] \\[3ex]
+          x_2 = 150^\circ \quad[\text{second value of } x] \\[5ex]
+
+          \text{When } p = -\dfrac{5}{3} \\[5ex]
+          \sin x = -\dfrac{5}{3} \\[5ex]
+          -\dfrac{5}{3} \lt -1 \quad[-1 \le \sin x \le 1] \\[5ex]
+          x \text{ DNE} \\[5ex]
+
+          \underline{\text{Angles in Radians}} \\[3ex]
+          x_1 = 30 ^\circ \times \dfrac{\pi}{180^\circ} \\[5ex]
+          = \dfrac{\pi}{6} \\[5ex]
+
+          x_2 = 150 ^\circ \times \dfrac{\pi}{180^\circ} \\[5ex]
+          = \dfrac{5\pi}{6} \\[5ex]
+          $
+          <u>Check</u> <br>
+          <table>
+            <caption>$x = \dfrac{\pi}{6},\; \dfrac{5\pi}{6}$</caption>
+            <tr>
+              <th style="width: 90%;">LHS</th>
+              <th style="width: 10%;">RHS</th>
+            </tr>
+            <tr>
+              <td>$6\sin^2 x + 7\sin x - 5$</td>
+              <td>$0$</td>
+            </tr>
+            <tr>
+              <td>
+                $
+                x = \dfrac{\pi}{6} \\[5ex]
+                ................................. \\[3ex]
+                \sin\left(\dfrac{\pi}{6}\right) = 0.5 \\[5ex]
+                \sin^2\left(\dfrac{\pi}{6}\right) = 0.5^2 = 0.25 \\[5ex]
+                ................................. \\[3ex]
+                6(0.25) + 7(0.5) - 5 \\[3ex]
+                = 1.5 + 3.5 - 5 \\[3ex]
+                = 0
+                $
+                <hr>
+                $
+                x = \dfrac{5\pi}{6} \\[5ex]
+                ................................. \\[3ex]
+                \sin\left(\dfrac{5\pi}{6}\right) = 0.5 \\[5ex]
+                \sin^2\left(\dfrac{5\pi}{6}\right) = 0.5^2 = 0.25 \\[5ex]
+                ................................. \\[3ex]
+                6(0.25) + 7(0.5) - 5 \\[3ex]
+                = 1.5 + 3.5 - 5 \\[3ex]
+                = 0
+                $
+              </td>
+              <td>$0$</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (29.) <b>Trigonometric Expressions:</b>
+        <br><br>
+        $
+        \dfrac{2\sin x\cos x}{\cos^2 x - \sin^2 x} = \\[5ex]
+        (A)\;\; \dfrac{2}{\cos x - \sin x} \\[5ex]
+        (B)\;\; 2\sin x\cos x \\[3ex]
+        (C)\;\; \tan 2x \\[3ex]
+        (D)\;\; \tan x\\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-29')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-29">
+          <br>
+          $
+          \underline{\text{Double-Angle Formulas}} \\[3ex]
+          2\sin x \cos x = \sin (2x) \\[3ex]
+          \cos^2 x - \sin^2 x = \cos (2x) \\[5ex]
+
+          \dfrac{2\sin x\cos x}{\cos^2 x - \sin^2 x} \\[5ex]
+          = \dfrac{\sin(2x)}{\cos(2x)} \\[5ex]
+          = \tan(2x) \quad[\text{Quotient Identity}]
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (30.) <b>Trigonometric Expressions:</b>
+        <br><br>
+        $\sin\left[\dfrac{\pi}{2} - x\right] + \cos\left[x + \dfrac{\pi}{2}\right] = \\[5ex]
+        (A)\;\; \tan \pi \\[3ex]
+        (B)\;\; \sin x - \cos x \\[3ex]
+        (C)\;\; \cos x - \sin x \\[3ex]
+        (D)\;\; 1 - \sin x - \cos x \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-30')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-30">
+          <br>
+          $
+          \underline{\text{Convert Angles in Radians to Degrees}} \\[3ex]
+          \pi \text{ radians} = 180^\circ \\[3ex]
+          \dfrac{\pi}{2} \text{ radians} = \dfrac{180^\circ}{2} = 90^\circ \\[5ex]
+
+          \sin\left[\dfrac{\pi}{2} - x\right] + \cos\left[x + \dfrac{\pi}{2}\right] \\[5ex]
+          = \sin(90 - x) + \cos(x + 90) \\[3ex]
+          .................................................. \\[3ex]
+          \sin(90 - x) = \cos(x) \quad[\text{Cofunction Identity}] \\[3ex]
+          .................................................. \\[3ex]
+          = \cos(x) + \cos(x + 90) \\[3ex]
+          .............................................................................. \\[3ex]
+          \cos \alpha + \cos \beta =
+          2 \cos \left(\dfrac{\alpha + \beta}{2}\right) \cos \left(\dfrac{\alpha - \beta}{2}\right)
+          \quad[\text{Sum-to-Product Formula}] \\[5ex]
+          .............................................................................. \\[3ex]
+          = 2 \cos \left[\dfrac{x + (x + 90)}{2}\right] \cos \left[\dfrac{x - (x + 90)}{2}\right] \\[5ex]
+          = 2 \cos \left(\dfrac{x + x + 90}{2}\right) \cos \left(\dfrac{x - x - 90}{2}\right) \\[5ex]
+          = 2 \cos \left(\dfrac{2x + 90}{2}\right) \cos \left(\dfrac{-90}{2}\right) \\[5ex]
+          = 2 \cos \left[\dfrac{2(x + 45)}{2}\right] \cos (-45) \\[5ex]
+          .................................................. \\[3ex]
+          \cos(-45^\circ) = \cos(45^\circ) \quad[\text{Even Function}] \\[3ex]
+          = \dfrac{\sqrt{2}}{2} \quad[\text{Unit Circle Trigonometry}] \\[5ex]
+          \text{Also:} \\[3ex]
+          \sin(45^\circ) = \dfrac{\sqrt{2}}{2} \quad[\text{Unit Circle Trigonometry}] \\[5ex]
+          .................................................. \\[3ex]
+          = 2 \times \cos (x + 45) \times \dfrac{\sqrt{2}}{2} \\[5ex]
+          = \sqrt{2}\cos(x + 45) \\[3ex]
+          .................................................. \\[3ex]
+          \cos(x + 45) = \cos(x) \cos(45) - \sin(x)\sin(45) \quad[\text{Sum Formula}] \\[3ex]
+          = \cos(x) \times \dfrac{\sqrt{2}}{2} - \sin(x) \times \dfrac{\sqrt{2}}{2} \\[5ex]
+          = \dfrac{\sqrt{2}}{2}[\cos(x) - \sin(x)] \\[5ex]
+          .................................................. \\[3ex]
+          = \sqrt{2} \times \dfrac{\sqrt{2}}{2}[\cos(x) - \sin(x)] \\[5ex]
+          = \dfrac{2}{2}[\cos(x) - \sin(x)] \\[5ex]
+          = \cos(x) - \sin(x)
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (31.) <b>Differential Calculus:</b> Given that $y = (5 - 2x)^5$, then $\dfrac{dy}{dx} = $
+        <br><br>
+        $
+        (A)\;\; -5(5 - 2x)^4 \\[3ex]
+        (B)\;\; 5(5 - 2x)^4 \\[3ex]
+        (C)\;\; 10(5 - 2x)^4 \\[3ex]
+        (D)\;\; -10(5 - 2x)^4 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-31')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-31">
+          <br>
+          $
+          \text{Let } p = 5 - 2x \hspace{7.5em} \text{Hence } y = p^5 \\[3ex]
+          \dfrac{dp}{dx} = -2 \hspace{10em} \dfrac{dy}{dp} = 5p^4 \quad[\text{Power Rule}] \\[5ex]
+          \dfrac{dy}{dx} = \dfrac{dp}{dx} \times \dfrac{dy}{dp} \quad[\text{Chain Rule}] \\[5ex]
+          = -2(5p^4) \\[3ex]
+          = -10p^4 \\[3ex]
+          = -10(5 - 2x)^4
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (32.) <b>Differential Calculus:</b>
+        <br><br>
+        $
+        \dfrac{d}{dx} x\sin 2x = \\[5ex]
+        (A)\;\; \sin 2x + 2x\cos 2x \\[3ex]
+        (B)\;\; -\cos 2x - 2\sin 2x \\[3ex]
+        (C)\;\; \sin 2x - 2x\cos 2x \\[3ex]
+        (D)\;\; x\cos 2x + \sin 2x \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-32')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-32">
+          <br>
+          $
+          .......................................... \\[3ex]
+          \text{Let } p = 2x \hspace{8em} \text{Hence } y = \sin(p) \\[3ex]
+          \dfrac{dp}{dx} = 2 \hspace{10em} \dfrac{dy}{dp} = \cos(p) \\[5ex]
+          \dfrac{dy}{dx} = \dfrac{dp}{dx} \times \dfrac{dy}{dp} \quad[\text{Chain Rule}] \\[5ex]
+          = 2\cos(p) \\[3ex]
+          = 2\cos(2x) \\[3ex]
+          .......................................... \\[3ex]
+          \dfrac{d}{dx} x\sin 2x = \\[5ex]
+          = x \times \dfrac{d}{dx} [\sin(2x)] + \sin(2x) \times \dfrac{d}{dx} (x) \quad[\text{Product Rule}] \\[5ex]
+          = x[2\cos(2x)] + \sin(2x)[1] \\[3ex]
+          = 2x\cos{2x} + \sin(2x) \\[3ex]
+          = \sin 2x + 2x\cos 2x
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (33.) <b>Applications of Differential Calculus: Related Rates:</b> The area of a square increases at a rate of
+        $10\;cm^2 s^{-1}$. <br>
+        The rate of increase of its side when it has a length of $2\;cm$ is
+        <br><br>
+        $
+        (A)\;\; 0.2\;cms^{-1} \\[3ex]
+        (B)\;\; 2.0\;cms^{-1} \\[3ex]
+        (C)\;\; 2.5\;cms^{-1} \\[3ex]
+        (D)\;\; 5.0\;cms^{-1} \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-33')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-33">
+          <br>
+          $
+          \underline{\text{Square}} \\[3ex]
+          \text{Length, } L = 2\;cm \\[3ex]
+          \text{Area, } A = L^2 \\[3ex]
+          \dfrac{dA}{dL} = 2L \quad[\text{Power Rule}] \\[5ex]
+          = 2(2) \\[3ex]
+          = 4\;cm \\[5ex]
+
+          \dfrac{dL}{dA} = \dfrac{1}{4} \\[5ex]
+          = 0.25\;cm^{-1} \\[5ex]
+
+          \dfrac{dA}{dt} = 10\;cm^2/s \quad[t = \text{time}] \\[5ex]
+
+          \dfrac{dL}{dt} = \dfrac{dA}{dt} \times \dfrac{dL}{dA} \\[5ex]
+          = 10\;\dfrac{cm^2}{s} \times 0.25\;\dfrac{1}{cm} \\[5ex]
+          = 2.5\;cm/s \\[3ex]
+          = 2.5\;cms^{-1}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (34.) <b>Applications of Differential Calculus: Slope:</b> The point $P(1, 1)$ lies on the curve
+        $y = \dfrac{3x - 2}{2x - 1}$. <br>
+        The gradient of the tangent at Point $P$ is
+        <br><br>
+        $
+        (A)\;\; 1 \\[3ex]
+        (B)\;\; \dfrac{3}{2} \\[5ex]
+        (C)\;\; 5 \\[3ex]
+        (D)\;\; -1 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-34')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-34">
+          <br>
+          $
+          y = \dfrac{3x - 2}{2x - 1} = \dfrac{u}{v} \\[5ex]
+          u = 3x - 2 \hspace{7em} v = 2x - 1 \\[3ex]
+          u' = 3 \hspace{9em} v' = 2 \\[5ex]
+
+          y' = \dfrac{vu' - uv'}{v^2} \quad[\text{Quotient Rule}] \\[5ex]
+          = \dfrac{3(2x - 1) - 2(3x - 2)}{(2x - 1)^2} \\[5ex]
+          = \dfrac{6x - 3 - 6x + 4}{(2x - 1)^2} \\[5ex]
+          = \dfrac{1}{(2x - 1)^2} \\[5ex]
+
+          \text{At Point } P(1, 1) \\[3ex]
+          x = 1 \\[3ex]
+
+          y' = \dfrac{1}{[2(1) - 1]^2} \\[5ex]
+          = \dfrac{1}{(2 - 1)^2} \\[5ex]
+          = \dfrac{1}{1^2} \\[5ex]
+          = \dfrac{1}{1} \\[5ex]
+          = 1
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (35.) <b>Differential Calculus: Curve Sketching:</b> The curve $C$ has the equation $y = f(x)$ <br>
+        $C$ has a stationary point at $(-1, 2)$ <br>
+        If $f''(x) = \dfrac{6}{x^4} + 2$, then $(-1, 2)$ is
+        <br><br>
+        (A) an optimum point <br>
+        (B) a point of inflexion <br>
+        (C) a minimum turning point <br>
+        (D) a maximum turning point
+        <br><br>
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-35')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-35">
+          <br>
+          $
+          f''(x) = \dfrac{6}{x^4} + 2 \\[5ex]
+          \text{At } (-1, 2) \\[3ex]
+          x = -1 \\[3ex]
+          f''(-1) = \dfrac{6}{(-1)^4} + 2 \\[5ex]
+          = \dfrac{6}{1} + 2 \\[5ex]
+          = 6 + 2 \\[3ex]
+          = 8 \gt 0 \\[5ex]
+
+          \text{Because } f''(-1) \gt 0; \\[3ex]
+          (-1, 2) \text{ is a minimum turning point} \quad[\text{Second Derivative Test}]
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (36.) <b>Kinematics:</b> <u>Item 36</u> refers to the following graph which shows the journey of a boy, where
+        time is given in seconds and
+        velocity in $ms^{-1}$.
+        <br><br>
+        <img src="images/Paper01/MayJune2026/Questions/Number36.png" alt="Number 36">
+        <br><br>
+        During the journey, there is a stage where the boy accelerates. <br>
+        The value of the acceleration is
+        <br><br>
+        $
+        (A)\;\; -10.0\;ms^{-2} \\[3ex]
+        (B)\;\; 2.5\;ms^{-2} \\[3ex]
+        (C)\;\; 3.5\;ms^{-2} \\[3ex]
+        (D)\;\; 20.0\;ms^{-2} \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-36')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-36">
+          <br>
+          $
+          \text{acceleration, } a = \dfrac{\Delta\text{Velocity}}{\Delta\text{Time}} \\[5ex]
+          = \dfrac{20 - 10}{8 - 4} \\[5ex]
+          = \dfrac{10}{4} \\[5ex]
+          = 2.5\;ms^{-2}
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (37.) <b>Integral Calculus:</b> If $y = 3x^2 + \cos x$, then $\displaystyle\int y\;dx =$
+        <br><br>
+        $
+        (A)\;\; x^3 - \sin x + c \\[3ex]
+        (B)\;\; x^3 + \sin x + c \\[3ex]
+        (C)\;\; 6x - \sin x + c \\[3ex]
+        (D)\;\; 3x^3 - \sin x + c \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-37')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-37">
+          <br>
+          $
+          \displaystyle\int y\;dx \\[4ex]
+          = \displaystyle\int (3x^2 + \cos x)\;dx \\[4ex]
+          = \dfrac{3x^3}{3} + \sin x + c \\[5ex]
+          = x^3 + \sin x + c
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (38.) <b>Integral Calculus:</b> $\displaystyle\int_{4}^{1} f(x)\;dx = 6$, then
+        $\displaystyle\int_{4}^{1} 4f(x)\;dx + 5$ =
+        <br><br>
+        $
+        (A)\;\; 9 \\[3ex]
+        (B)\;\; 11 \\[3ex]
+        (C)\;\; 29 \\[3ex]
+        (D)\;\; 44 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-38')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-38">
+          <br>
+          $
+          \displaystyle\int_{4}^{1} f(x)\;dx = 6 \\[5ex]
+          \displaystyle\int_{4}^{1} 4f(x)\;dx + 5 \\[5ex]
+          = 4 \displaystyle\int_{4}^{1} f(x)\;dx + 5 \\[5ex]
+          = 4(6) + 5 \\[3ex]
+          = 24 + 5 \\[3ex]
+          = 29
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (39.) <b>Integral Calculus:</b> The value of $a$ for which
+        $\displaystyle\int_{0}^{a} (x^2 - 5)\;dx = \dfrac{50}{3}$ is
+        <br><br>
+        $
+        (A)\;\; 5 \\[3ex]
+        (B)\;\; 6 \\[3ex]
+        (C)\;\; 8 \\[3ex]
+        (D)\;\; 10 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-39')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-39">
+          <br>
+          $
+          \displaystyle\int_{0}^{a} (x^2 - 5)\;dx \\[5ex]
+          = \left[\dfrac{x^3}{3} - 5x + C\right]_{0}^{a} \quad[C \text{ is an arbitrary constant}] \\[5ex]
+          = \left[\dfrac{a^3}{3} - 5a + C\right] - \left[\dfrac{0^3}{3} - 5(0) + C\right] \\[5ex]
+          = \dfrac{a^3}{3} - 5a + C - \dfrac{0}{3} + 0 - C \\[5ex]
+          = \dfrac{a^3}{3} - 5a \\[5ex]
+
+          \displaystyle\int_{0}^{a} (x^2 - 5)\;dx = \dfrac{50}{3} \\[5ex]
+          \implies \\[3ex]
+          \dfrac{a^3}{3} - 5a = \dfrac{50}{3} \\[5ex]
+          \text{LCD } = 3 \\[3ex]
+          a^3 - 3(5a) = 50 \\[3ex]
+          a^3 - 15a - 50 = 0 \\[5ex]
+
+          \underline{\text{Rational Zero Theorem}} \\[3ex]
+          \text{The polynomial is in standard form} \\[3ex]
+          \text{Leading Coefficient, } LC = 1 \\[3ex]
+          \text{Factors of LC} = \pm 1 \\[5ex]
+
+          \text{Constant Term, } CT = -50 \\[3ex]
+          \text{Factors of CT} = \pm 1, \pm 2, \pm 5, \pm 10, \pm 25, \pm 50 \\[5ex]
+
+          \text{Possible Rational Zeros} \\[3ex]
+          = \dfrac{\text{Factors of CT}}{\text{Factors of LC}} \\[5ex]
+          = \dfrac{\pm 1}{\pm 1}, \; \dfrac{\pm 2}{\pm 1}, \; \dfrac{\pm 5}{\pm 1}, \; \dfrac{\pm 10}{\pm 1} \;
+          \dfrac{\pm 25}{\pm 1}, \; \dfrac{\pm 50}{\pm 1} \\[5ex]
+          = \pm 1, \pm 2, \pm 5, \pm 10, \pm 25, \pm 50 \\[5ex]
+          $
+          Let us test only the possible zeros in the options. <br>
+          Once we find an answer, we stop.
+          <br><br>
+          $
+          \text{Try } a = 5 \\[3ex]
+          5^3 - 15(5) - 50 \\[3ex]
+          = 125 - 75 - 50 \\[3ex]
+          = 0 \\[5ex]
+
+          a = 5 \\[3ex]
+          $
+          Please Note: When calculating definite integrals, we can omit the arbitrary constant because they cancel out.
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (40.) <b>Applications of Integral Calculus: Areas of Curves:</b> The region <b>R</b> is enclosed by the
+        <i>x</i>-axis, the curve $y = -x^2 + 2$, and the lines $x = 0$ and $x = 1$. <br>
+        The area of <b>R</b> is
+        <br><br>
+        $
+        (A)\;\; 1 \\[3ex]
+        (B)\;\; \dfrac{5}{3} \\[5ex]
+        (C)\;\; 2 \\[3ex]
+        (D)\;\; \dfrac{7}{3} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-40')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-40">
+          <br>
+          $
+          \underline{\text{Sign of the Curve at the Endpoints}} \\[3ex]
+          \text{When: } \\[3ex]
+          x = 0 \\[3ex]
+          y = -(0)^2 + 2 \\[3ex]
+          = -0 + 2 \\[3ex]
+          = 2 \quad\text{positive: above the $x$-axis} \\[5ex]
+
+          \text{When: } \\[3ex]
+          x = 1 \\[3ex]
+          y = -(1)^2 + 2 \\[3ex]
+          = -1 + 2 \\[3ex]
+          = 1 \quad\text{positive: above the $x$-axis} \\[3ex]
+          $
+          The curve is completely above the <i>x</i>-axis
+          <br><br>
+          $
+          \text{Area} = \displaystyle\int_{0}^{1} (-x^2 + 2)\;dx \\[5ex]
+          = \left[-\dfrac{x^3}{3} + 2x + C\right]_{0}^{1} \quad[C \text{ is an arbitrary constant}] \\[5ex]
+          = \left[-\dfrac{(1)^3}{3} + 2(1) + C\right] - \left[-\dfrac{(0)^3}{3} + 2(0) + C\right] \\[5ex]
+          = -\dfrac{1}{3} + 2 + C + 0 - 0 - C \\[5ex]
+          = \dfrac{-1 + 6}{3} \\[5ex]
+          = \dfrac{5}{3}\text{ square units} \\[3ex]
+          $
+          Please Note: When calculating definite integrals, we can omit the arbitrary constant because they cancel out.
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (41.) <b>Descriptive Statistics: Measures of Spread:</b> <u>Item 41</u> refers to the following stem and leaf
+        diagram which shows the heights, in cm, of 12 students.
+        <br><br>
+        <img src="images/Paper01/MayJune2026/Questions/Number41.png" alt="Number 41">
+        <br><br>
+        The value of the interquartile range is
+        <br><br>
+        $
+        (A)\;\; 9.5\;cm \\[3ex]
+        (B)\;\; 18.5\;cm \\[3ex]
+        (C)\;\; 121.5\;cm \\[3ex]
+        (D)\;\; 130.5\;cm \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-41')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-41">
+          <br>
+          $
+          \text{population size} = 12 \\[3ex]
+          \text{Lower Quartile Position} = \dfrac{N}{4}th \\[5ex]
+          = \dfrac{12}{4}th \\[5ex]
+          = 3rd\text{ position} \\[3ex]
+          $
+          However, because the position is an integer, we shall use the 3rd position and the 4th position to find the
+          lower quartile.
+          <br><br>
+          $
+          \text{Lower Quartile, } Q_1 = \dfrac{3rd\text{ value} + 4th\text{ value}}{2} \quad
+          [\text{Because the position is an integer}] \\[5ex]
+          = \dfrac{119 + 124}{2} \\[5ex]
+          = \dfrac{243}{2} \\[5ex]
+          = 121.5 \\[5ex]
+
+          \text{Upper Quartile Position} = \dfrac{3N}{4}th \\[5ex]
+          = \dfrac{3 \times 12}{4}th \\[5ex]
+          = 9th\text{ position} \\[3ex]
+          $
+          However, because the position is an integer, we shall use the 9th position and the 10th position to find the
+          upper quartile.
+          <br><br>
+          $
+          \text{Upper Quartile, } Q_3 = \dfrac{9th\text{ value} + 10th\text{ value}}{2} \quad
+          [\text{Because the position is an integer}] \\[5ex]
+          = \dfrac{140 + 140}{2} \\[5ex]
+          = \dfrac{280}{2} \\[5ex]
+          = 140 \\[5ex]
+
+          \text{Interquartile Range, } IQR = Q_3 - Q_1 \\[3ex]
+          = 140 - 121.5 \\[3ex]
+          = 18.5\;cm
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (42.) <b>Descriptive Statistics: Measures of Spread:</b> A survey was conducted among 20 doctors and the
+        following information was collected: $\bar{x} = 6$ and $\Sigma f(x - \bar{x})^2 = 115$
+        <br><br>
+        The variance of the data is
+        <br><br>
+        $
+        (A)\;\; 2.20 \\[3ex]
+        (B)\;\; 2.30 \\[3ex]
+        (C)\;\; 2.40 \\[3ex]
+        (D)\;\; 5.75 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-42')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-42">
+          <br>
+          $
+          \underline{\text{Sample}} \\[3ex]
+          \text{sample size, } n = 20 \\[3ex]
+          \text{sample variance, } s^2 = \dfrac{\Sigma f(x - \bar{x})^2}{n - 1} \\[5ex]
+          = \dfrac{115}{20 - 1} \\[5ex]
+          = \dfrac{115}{19} \\[5ex]
+          = 6.052631579 \\[5ex]
+
+          \underline{\text{Population}} \\[3ex]
+          \text{population size, } N = 20 \\[3ex]
+          \text{population variance, } \sigma^2 = \dfrac{\Sigma f(x - \bar{x})^2}{N} \\[5ex]
+          = \dfrac{115}{20} \\[5ex]
+          = \dfrac{115}{20} \\[5ex]
+          = 5.75 \\[3ex]
+          $
+          Please Note: CSEC treats the standard variance formula as $\dfrac{\Sigma f(x - \bar{x})^2}{n}$. <br>
+          Please follow CSEC rules regardless of my explanations. <br>
+          I do not grade your work. They do.
+        </div>
+      </div>
+    </div>
+
+    <br><br>
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        <u>Items 43 and 44</u> refer to the following Venn diagram. <br>
+        There are 120 students in a school's music club. <br>
+        The Venn diagram shows the probabilities that a randomly selected student plays the piano (N) or guitar (G).
+        <br><br>
+        <img src="images/Paper01/MayJune2026/Questions/Numbers43-44.png" alt="Numbers 43-44">
+      </div>
+    </div>
+    <br><br>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (43.) <b>Probability:</b> What is the value of X?
+        <br><br>
+        $
+        (A)\;\; 0.10 \\[3ex]
+        (B)\;\; 0.35 \\[3ex]
+        (C)\;\; 0.90 \\[3ex]
+        (D)\;\; 1.00 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-43')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-43">
+          <br>
+          $
+          0.4 + 0.15 + 0.35 + X = 1 \quad[\text{total probability}] \\[3ex]
+          0.9 + X = 1 \\[3ex]
+          X = 1 - 0.9 \\[3ex]
+          X = 0.1
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (44.) <b>Probability:</b> What is $P(N | G)$?
+        <br><br>
+        $
+        (A)\;\; 0.10 \\[3ex]
+        (B)\;\; 0.40 \\[3ex]
+        (C)\;\; 0.47 \\[3ex]
+        (D)\;\; 0.70 \\[3ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-44')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-44">
+          <br>
+          $
+          P(N | G) = \dfrac{P(N \cap G)}{P(G)} \\[5ex]
+          = \dfrac{0.35}{0.35 + 0.15} \\[5ex]
+          = \dfrac{0.35}{0.5} \\[5ex]
+          = 0.7
+          $
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-row w3-container">
+      <div class="w3-topbar w3-padding">
+        (45.) <b>Probability:</b> A bag contains 15 balls numbered 1 through 15. <br>
+        What is the probability of selecting a ball that has an odd number and is divisible by 5?
+        <br><br>
+        $
+        (A)\;\; \dfrac{2}{15} \\[5ex]
+        (B)\;\; \dfrac{1}{5} \\[5ex]
+        (C)\;\; \dfrac{7}{15} \\[5ex]
+        (D)\;\; \dfrac{8}{15} \\[5ex]
+        $
+        <button class="solutions" onclick="solutions('solutionCSEC-MayJune-2026-45')">Show/Hide Answer</button>
+        <div class="result" id="solutionCSEC-MayJune-2026-45">
+          <br>
+          Let the: <br>
+          sample space = $S$ <br>
+          event of a ball that has an odd number and is divisible by 5 = $E$
+          <br><br>
+          $
+          S = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\} \\[3ex]
+          n(S) = 15 \\[5ex]
+
+          E = \{5, 15\} \\[3ex]
+          n(E) = 2 \\[5ex]
+
+          P(E) = \dfrac{n(E)}{n(S)} \\[5ex]
+          = \dfrac{2}{15}
+          $
         </div>
       </div>
     </div>

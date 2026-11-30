@@ -15,6 +15,30 @@ if (presentHour < 12) {
 
 document.getElementById("greetings").innerHTML = greeting;
 
+document.addEventListener("DOMContentLoaded", function () {
+            const el = document.getElementById("user-datetime");
+            if (!el) return;
+
+            function updateDateTime() {
+              const now = new Date();
+              el.textContent =
+                new Intl.DateTimeFormat(undefined, {
+                  weekday: "long",
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                  hour: "numeric",
+                  minute: "2-digit",
+                  second: "2-digit",
+                  timeZoneName: "short",
+                }).format(now) + ".";
+            }
+
+            updateDateTime();
+            setInterval(updateDateTime, 1000);
+});
+          
+
 // Solutions to the Questions
 function solutions(solution) {
   var e = document.getElementById(solution);

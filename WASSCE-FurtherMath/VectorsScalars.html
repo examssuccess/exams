@@ -125,9 +125,7 @@
       <p>
         <span id="greetings"></span> <br>
         I greet you this day,
-        <script>
-          document.write(Date() + ".");
-        </script>
+        <span id="user-datetime"></span>
         <br><br>
         These are the solutions to the WASSCE Further Mathematics past questions on the topics: Vectors and Scalars.
         <br>
@@ -170,38 +168,40 @@
     <div class="w3-container w3-padding-32" id="formulas">
       <h2>Symbols and Formulas</h2>
       <p>
-        (1.) A(<i>x</i>, <i>y</i>) <br>
-        Point: A <br>
-        (): parenthesis <br>
-        <i>x</i> = <i>x</i>-coordinate <br>
-        <i>y</i> = <i>y</i>-coordinate
+        (1.) $A(x, y)$ <br>
+        Point: $A$ <br>
+        $()$: parentheses <br>
+        $x$: $x$-coordinate <br>
+        $y$: $y$-coordinate
         <br><br>
-        (2.) <b>A</b>$\langle x, y \rangle$ <br>
-        Vector: <b>A</b> <br>
+
+        (2.) $\mathbf{A} = \langle x, y \rangle$ <br>
+        Vector: $\mathbf{A}$ <br>
         $\langle \rangle$: angle brackets <br>
-        <i>x</i> = horizontal component <br>
-        <i>y</i> = vertical component
+        $x$: horizontal component <br>
+        $y$: vertical component
         <br><br>
-        (3.) Given a vector: $\overrightarrow{AB}$ <br><br>
+
+        (3.) Given a displacement vector: $\overrightarrow{AB}$ <br><br>
         $
-        \overrightarrow{AB} = \vec{B} - \vec{A} \\[3ex]
-        first\;\;vector = \vec{A} = \langle A_x, A_y \rangle \\[3ex]
-        second\;\;vector = \vec{B} = \langle B_x, B_y \rangle \\[3ex]
+        \overrightarrow{AB} = \mathbf{B} - \mathbf{A} \\[3ex]
+        \text{initial position vector} = \mathbf{A} = \langle A_x, A_y \rangle \\[3ex]
+        \text{terminal position vector} = \mathbf{B} = \langle B_x, B_y \rangle \\[3ex]
         \overrightarrow{AB} = \langle B_x - A_x, B_y - A_y \rangle \\[3ex]
         \overrightarrow{AB} = -\overrightarrow{BA} \\[5ex]
         $
 
-        (4.) Given a vector: $\overrightarrow{BA}$ <br><br>
+        (4.) Given a displacement vector: $\overrightarrow{BA}$ <br><br>
         $
-        \overrightarrow{BA} = \vec{A} - \vec{B} \\[3ex]
-        first\;\;vector = \vec{B} = \langle B_x, B_y \rangle \\[3ex]
-        second\;\;vector = \vec{A} = \langle A_x, A_y \rangle \\[3ex]
+        \overrightarrow{BA} = \mathbf{A} - \mathbf{B} \\[3ex]
+        \text{initial position vector} = \mathbf{B} = \langle B_x, B_y \rangle \\[3ex]
+        \text{terminal position vector} = \mathbf{A} = \langle A_x, A_y \rangle \\[3ex]
         \overrightarrow{BA} = \langle A_x - B_x, A_y - B_y \rangle \\[3ex]
         \overrightarrow{BA} = -\overrightarrow{AB} \\[5ex]
         $
 
-        (5.) Given several vectors: <br>
-        Notice the colors and the pattern <br><br>
+        (5.) Triangle and Polygon Laws of Vector Addition: <br>
+        Notice the colors and the head-to-tail pattern <br><br>
         $
         (a.)\;\; \overrightarrow{AB} = -\overrightarrow{BA} \\[3ex]
         (b.)\;\; \overrightarrow{CD} = -\overrightarrow{DC} \\[3ex]
@@ -218,134 +218,176 @@
         \overrightarrow{EF} = -\overrightarrow{OE} + \overrightarrow{OF} \\[5ex]
         $
 
-        (7.) Given the magnitude of two vectors say: $|A|$ and $|B|$ and the angle between the vectors say $\theta$, the
-        magnitude of the resultant vector say |R| is given by the Cosine Law for Vectors: <br>
+        (7.) Given a vector $\mathbf{a} = x\mathbf{i} + y\mathbf{j}$, the: <br>
+        (a.) magnitude is $|\mathbf{a}| = \sqrt{x^2 + y^2}$
+        <br><br>
+        (b.) unit vector in the direction of $\mathbf{a}$ is $\hat{\mathbf{a}} = \dfrac{\mathbf{a}}{|\mathbf{a}|}$ (for
+        $\mathbf{a} \ne \mathbf{0}$)
+        <br><br>
+
+        (8.) Given the magnitudes of two vectors $|\mathbf{A}|$ and $|\mathbf{B}|$ and the angle $\theta$ between them,
+        the
+        magnitude of the resultant vector $|\mathbf{R}| = |\mathbf{A} + \mathbf{B}|$ is given by the Cosine Law for
+        Vectors:
+        <br>
         Provided the Triangle Inequality holds:
         <br><br>
         $
-        |A| - |B| \lt |R| \lt |A| + |B| \\[5ex]
-        |R|^2 = |A|^2 + |B|^2 + 2 |A| |B| \cos\theta \\[5ex]
+        \big||\mathbf{A}| - |\mathbf{B}|\big| \le |\mathbf{R}| \le |\mathbf{A}| + |\mathbf{B}| \\[5ex]
+        |\mathbf{R}|^2 = |\mathbf{A}|^2 + |\mathbf{B}|^2 + 2|\mathbf{A}||\mathbf{B}|\cos\theta \\[5ex]
         $
-        (Please <b>NOTE:</b> <i>The Cosine Law for Vectors is different from the Cosine Law for Triangles</i>)
+        (Please <b>NOTE:</b> <i>The Cosine Law for Vectors uses $+ 2|\mathbf{A}||\mathbf{B}|\cos\theta$, whereas the
+          Cosine
+          Law for Triangles uses $- 2ab\cos C$.</i>)
         <br><br>
-        (8.) Given vectors in component form OR unit vectors: <br>
-        Say for a two-dimensional vector <b>A</b>: <br><br>
+
+        (9.) Vectors in component form and standard unit vector form: <br>
+        For a two-dimensional vector $\mathbf{A}$: <br><br>
         $
-        \boldsymbol{A}\langle x, y \rangle = x\boldsymbol{i} + y\boldsymbol{j} \\[3ex]
+        \mathbf{A} = \langle x, y \rangle = x\mathbf{i} + y\mathbf{j} \\[3ex]
         $
-        Say for a three-dimensional vector <b>C</b>: <br><br>
+        For a three-dimensional vector $\mathbf{C}$: <br><br>
         $
-        \boldsymbol{C}\langle x, y, z \rangle = x\boldsymbol{i} + y\boldsymbol{j} + z\boldsymbol{k} \\[3ex]
+        \mathbf{C} = \langle x, y, z \rangle = x\mathbf{i} + y\mathbf{j} + z\mathbf{k} \\[3ex]
         $
         <b>Sum</b> and <b>Difference</b> of Vectors <br>
-        Assume we have two two-dimensional vectors: <b>C</b> and <b>D</b>: <br><br>
-        $
-        \boldsymbol{C}\langle c_1, c_2 \rangle = c_1\boldsymbol{i} + c_2\boldsymbol{j} \\[3ex]
-        \boldsymbol{D}\langle d_1, d_2 \rangle = d_1\boldsymbol{i} + d_2\boldsymbol{j} \\[5ex]
-        \underline{Sum} \\[3ex]
-        \vec{C} + \vec{D} \\[3ex]
-        = \langle c_1 + d_1, c_2 + d_2 \rangle \\[3ex]
-        = (c_1 + d_1)\boldsymbol{i} + (c_2 + d_2)\boldsymbol{j} \\[5ex]
-        \underline{Difference} \\[3ex]
-        \vec{C} - \vec{D} \\[3ex]
-        = \langle c_1 - d_1, c_2 - d_2 \rangle \\[3ex]
-        = (c_1 - d_1)\boldsymbol{i} + (c_2 - d_2)\boldsymbol{j} \\[5ex]
-        $
-        Assume we have two three-dimensional vectors: <b>C</b> and <b>D</b>: <br><br>
-        $
-        \boldsymbol{C}\langle c_1, c_2, c_3 \rangle = c_1\boldsymbol{i} + c_2\boldsymbol{j} + c_3\boldsymbol{k} \\[3ex]
-        \boldsymbol{D}\langle d_1, d_2, d_3 \rangle = d_1\boldsymbol{i} + d_2\boldsymbol{j} + d_3\boldsymbol{j} \\[5ex]
-        \underline{Sum} \\[3ex]
-        \vec{C} + \vec{D} \\[3ex]
-        = \langle c_1 + d_1, c_2 + d_2, c_3 + d_3 \rangle \\[3ex]
-        = (c_1 + d_1)\boldsymbol{i} + (c_2 + d_2)\boldsymbol{j} + (c_3 + d_3)\boldsymbol{k} \\[5ex]
-        \underline{Difference} \\[3ex]
-        \vec{C} - \vec{D} \\[3ex]
-        = \langle c_1 - d_1, c_2 - d_2, c_3 - d_3 \rangle \\[3ex]
-        = (c_1 - d_1)\boldsymbol{i} + (c_2 - d_2)\boldsymbol{j} + (c_3 - d_3)\boldsymbol{k} \\[5ex]
-        $
-        (9.) A displacement vector say $\overrightarrow{OA}$ beginning from the origin, <i>O</i> and ending at the point
-        <i>A</i> is the position vector, $\overrightarrow{A}$
-        <br><br>
-        (10.) <b>Section Formula</b> <br>
-        Given two points say <i>A</i> and <i>B</i> with position vectors: $\overrightarrow{A}$ and $\overrightarrow{B}$
-        respectively, if a point say <i>C</i> divides the line segment |AC| in the ratio: <i>m</i>:<i>n</i>, then the
-        position vector of <i>C</i> is given by:
-        $
-        \overrightarrow{C} = \dfrac{m\overrightarrow{B} + n\overrightarrow{A}}{m + n} \\[5ex]
-        $
-        (11.) <b>Collinearity of Points using Vectors</b> <br>
-        Given two vectors say: $\overrightarrow{A}$ and $\overrightarrow{B}$ and a scalar say <i>k</i>:
+        Assume we have two two-dimensional vectors $\mathbf{C}$ and $\mathbf{D}$:
         <br><br>
         $
-        Say: \overrightarrow{A} = \langle a_1, a_2 \rangle \\[5ex]
-        \overrightarrow{B} = \langle b_1, b_2 \rangle \\[5ex]
+        \mathbf{C} = \langle c_1, c_2 \rangle = c_1\mathbf{i} + c_2\mathbf{j} \\[3ex]
+        \mathbf{D} = \langle d_1, d_2 \rangle = d_1\mathbf{i} + d_2\mathbf{j} \\[5ex]
+        \underline{\text{Sum}} \\[3ex]
+        \mathbf{C} + \mathbf{D} = \langle c_1 + d_1, c_2 + d_2 \rangle = (c_1 + d_1)\mathbf{i} + (c_2 + d_2)\mathbf{j}
+        \\[5ex]
+        \underline{\text{Difference}} \\[3ex]
+        \mathbf{C} - \mathbf{D} = \langle c_1 - d_1, c_2 - d_2 \rangle = (c_1 - d_1)\mathbf{i} + (c_2 - d_2)\mathbf{j}
+        \\[5ex]
         $
+        Assume we have two three-dimensional vectors $\mathbf{C}$ and $\mathbf{D}$: <br><br>
+        $
+        \mathbf{C} = \langle c_1, c_2, c_3 \rangle = c_1\mathbf{i} + c_2\mathbf{j} + c_3\mathbf{k} \\[3ex]
+        \mathbf{D} = \langle d_1, d_2, d_3 \rangle = d_1\mathbf{i} + d_2\mathbf{j} + d_3\mathbf{k} \\[5ex]
+        \underline{\text{Sum}} \\[3ex]
+        \mathbf{C} + \mathbf{D} = \langle c_1 + d_1, c_2 + d_2, c_3 + d_3 \rangle = (c_1 + d_1)\mathbf{i} + (c_2 +
+        d_2)\mathbf{j} + (c_3 + d_3)\mathbf{k} \\[5ex]
+        \underline{\text{Difference}} \\[3ex]
+        \mathbf{C} - \mathbf{D} = \langle c_1 - d_1, c_2 - d_2, c_3 - d_3 \rangle = (c_1 - d_1)\mathbf{i} + (c_2 -
+        d_2)\mathbf{j} + (c_3 - d_3)\mathbf{k} \\[5ex]
+        $
+
+        (10.) A displacement vector $\overrightarrow{OA}$ beginning at the origin $O$ and ending at point $A$ is the
+        position vector $\mathbf{A}$.
+        <br><br>
+
+        (11.) <b>Section Formula</b> <br>
+        Given two points $A$ and $B$ with position vectors $\mathbf{A}$ and $\mathbf{B}$ respectively, if a point $C$
+        divides the line segment $AB$ internally in the ratio $m:n$, then the position vector of $C$ is given by:
+        <br><br>
+        $
+        \mathbf{C} = \dfrac{m\mathbf{B} + n\mathbf{A}}{m + n} \\[5ex]
+        $
+
+        (12.) <b>Collinearity of Three Points using Vectors</b> <br>
+        Three distinct points $A$, $B$, and $C$ are collinear if the displacement vectors $\overrightarrow{AB}$ and
+        $\overrightarrow{BC}$ (or $\overrightarrow{AB}$ and $\overrightarrow{AC}$) are parallel. <br>
+        Let $\mathbf{U} = \overrightarrow{AB} = \langle u_1, u_2 \rangle$ and
+        $\mathbf{V} = \overrightarrow{BC} = \langle v_1, v_2 \rangle$:
+        <br><br>
         (a.) <b>Scalar Multiple Method</b> <br>
-        The two vectors are collinear if one is a scalar multiple of the other. <br>
-        (<i>This concept also demonstrates the <b>linear dependency</b> of two vectors.</i>) <br>
-        OR <br>
-        The two vectors are collinear if the ratio of their corresponding components are equal.
+        The points are collinear if one displacement vector is a scalar multiple of the other
+        (demonstrating <b>linear dependence</b>):
         <br><br>
         $
-        \overrightarrow{A} = k \cdot \overrightarrow{B} \\[5ex]
-        OR \\[3ex]
-        \dfrac{a_1}{b_1} = \dfrac{a_2}{b_2} \\[6ex]
+        \mathbf{U} = k\mathbf{V} \quad \text{or} \quad \dfrac{u_1}{v_1} = \dfrac{u_2}{v_2} \quad (v_1, v_2 \ne 0)
+        \\[5ex]
         $
-        (b.) <b>Method of Determinants</b> <br>
-        Two vectors are collinear if their determinant is zero.
+        (b.) <b>Method of Determinants (2D)</b> <br>
+        The points are collinear if the $2 \times 2$ determinant of the displacement vectors is zero:
         <br><br>
         $
         \begin{vmatrix}
-        a_1 & a_2 \\[4ex]
-        b_1 & b_2
-        \end{vmatrix} = a_1b_2 - b_1a_2 = 0 \\[7ex]
+        u_1 & u_2 \\[2ex]
+        v_1 & v_2
+        \end{vmatrix} = u_1v_2 - v_1u_2 = 0 \\[5ex]
         $
-        (c.) <b>Dot Product Angle Between the Vectors</b> <br>
-        If the dot product angle between the two vectors is 0&deg; or 180&deg;, then the two vectors are
+        (c.) <b>Dot Product Angle Method</b> <br>
+        $
+        \mathbf{U} \cdot \mathbf{V} = |\mathbf{U}||\mathbf{V}|\cos\theta \\[3ex]
+        $
+        If the angle $\theta$ between $\mathbf{U}$ and $\mathbf{V}$ is $0^\circ$ or $180^\circ$, the three points are
         collinear.
         <br><br>
-        $
-        \overrightarrow{A} \cdot \overrightarrow{B} = |\overrightarrow{A}| |\overrightarrow{B}| \cos \theta \\[3ex]
-        where \\[3ex]
-        \theta = \text{dot product angle between the two vectors} \\[5ex]
-        $
-        (12.) <b>Parallelism of Vectors</b> <br>
-        Given two vectors, say $\overrightarrow{A}$ and $\overrightarrow{B}$: <br>
-        Assume a scalar, say <i>k</i> <br>
-        We can determine if the two vectors are parallel using any of these approaches.
+
+        (13.) <b>Parallelism of Vectors</b> <br>
+        Given two non-zero vectors $\mathbf{A}$ and $\mathbf{B}$, we can determine if they are parallel using any of
+        these approaches:
         <br><br>
         (a.) <b>Direction Vectors</b> <br>
-        Direction vectors indicate the orientation of a line. <br>
-        Parallel lines have proportional direction vectors. <br>
-        Two vectors are parallel if they lie on lines with equations that differ only by a scalar multiple.
+        Direction vectors indicate the orientation of a line. Parallel lines have proportional direction vectors (one is
+        a
+        non-zero scalar multiple of the other).
         <br><br>
         (b.) <b>Dot Product</b> <br>
-        Given the direction of the vectors, the dot product is:
         $
-        A \cdot B = |A| \cdot |B| \cdot \cos\theta \\[3ex]
+        \mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos\theta \\[3ex]
         $
-        where &theta; is the angle between the vectors. <br>
-        If &theta; = 0&deg; or &theta; = 180&deg;, the vectors are parallel.
+        where $\theta$ is the angle between the vectors. If $\theta = 0^\circ$ or $\theta = 180^\circ$, the vectors are
+        parallel.
         <br><br>
-        (c.) <b>Scalar Multiples</b> <br>
-        Vectors $\overrightarrow{A}$ and $\overrightarrow{B}$ are parallel if $\overrightarrow{B} = k \cdot
-        \overrightarrow{A}$ <br>
-        Also: <br>
-        If $A = (a_1, a_2, a_3, ...)$ and $B = (b_1, b_2, b_3, ...)$: <br>
-        the vectors are parallel if the ratio of the corresponding components are equal
+        (c.) <b>Scalar Multiples and Component Ratios</b> <br>
+        Non-zero vectors $\mathbf{A} = \langle a_1, a_2, a_3 \rangle$ and $\mathbf{B} = \langle b_1, b_2, b_3 \rangle$
+        are
+        parallel if $\mathbf{B} = k\mathbf{A}$ for some scalar $k \ne 0$. <br>
+        When all components are non-zero, the ratios of corresponding components are equal:
         <br><br>
         $
         \dfrac{b_1}{a_1} = \dfrac{b_2}{a_2} = \dfrac{b_3}{a_3} = k \\[5ex]
         $
-        If both vectors are zero vectors, they are considered parallel. <br>
-        If one vector is a zero vector and the other is not, they are not parallel. <br>
-        If any calculation of ratios result in undefined values (e.g., dividing by zero), the vectors are not parallel.
+        <i>Note on zero components:</i> If a component in one vector is $0$, the corresponding component in the other
+        vector must also be $0$ for the vectors to be parallel (e.g., $\langle 2, 0 \rangle$ and $\langle 6, 0 \rangle$
+        are parallel, whereas $\langle 2, 0 \rangle$ and $\langle 6, 1 \rangle$ are not).
         <br><br>
         (d.) <b>Cross Product (for 3D vectors)</b> <br>
-        Two vectors are parallel if the cross product: $A \times B$ is zero. <br>
-        The cross product measures the area of the parallelogram spanned by the two vectors. <br>
-        An area of zero units means that the vectors lie along the same or parallel lines.
+        Two vectors are parallel if their cross product is the zero vector: $\mathbf{A} \times \mathbf{B} = \mathbf{0}$.
+        <br>
+        The magnitude $|\mathbf{A} \times \mathbf{B}|$ measures the area of the parallelogram spanned by the two
+        vectors; an area of $0$ means the vectors lie along the same or parallel lines.
+        <br><br>
+        (14.) <b>Perpendicularity (Orthogonality) of Vectors</b> <br>
+        Two non-zero vectors $\mathbf{A}$ and $\mathbf{B}$ are <b>perpendicular</b> (or <b>orthogonal</b>) if the angle
+        $\theta$ between them is $90^\circ$ ($\frac{\pi}{2}\text{ rad}$).
+        <br><br>
+        Given two non-zero vectors $\mathbf{A}$ and $\mathbf{B}$, we can determine if they are perpendicular using any
+        of these approaches:
+        <br><br>
+        (a.) <b>Dot Product (2D and 3D)</b> <br>
+        Since $\cos 90^\circ = 0$, two non-zero vectors are perpendicular if and only if their dot product equals zero:
+        <br><br>
+        $
+        \mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos 90^\circ = 0 \\[3ex]
+        \text{2D: } \mathbf{A} = \langle a_1, a_2 \rangle,\; \mathbf{B} = \langle b_1, b_2 \rangle \implies
+        a_1b_1 + a_2b_2 = 0 \\[3ex]
+        \text{3D: } \mathbf{A} = \langle a_1, a_2, a_3 \rangle,\; \mathbf{B} = \langle b_1, b_2, b_3 \rangle \implies
+        a_1b_1 + a_2b_2 + a_3b_3 = 0 \\[5ex]
+        $
+        (b.) <b>2D Perpendicular Vector Shortcuts</b> <br>
+        For a 2D vector $\mathbf{A} = \langle a_1, a_2 \rangle = a_1\mathbf{i} + a_2\mathbf{j}$, swapping components and
+        negating one gives a perpendicular vector:
+        <br><br>
+        $
+        \mathbf{A}_\perp = \langle -a_2, a_1 \rangle \quad \text{or} \quad \langle a_2, -a_1 \rangle \\[3ex]
+        \langle a_1, a_2 \rangle \cdot \langle -a_2, a_1 \rangle = -a_1a_2 + a_2a_1 = 0 \\[5ex]
+        $
+        (c.) <b>Pythagorean Condition</b> <br>
+        For perpendicular vectors $\mathbf{A}$ and $\mathbf{B}$, the sum and difference form right-triangle diagonals
+        with equal magnitudes:
+        <br><br>
+        $
+        |\mathbf{A} + \mathbf{B}|^2 = |\mathbf{A}|^2 + |\mathbf{B}|^2 \\[3ex]
+        |\mathbf{A} - \mathbf{B}|^2 = |\mathbf{A}|^2 + |\mathbf{B}|^2 \\[5ex]
+        $
+        <i>Note:</i> By convention, the zero vector $\mathbf{0}$ has $\mathbf{A} \cdot \mathbf{0} = 0$ with any vector,
+        though perpendicularity is typically stated for non-zero vectors so the angle between them is well-defined.
       </p>
     </div>
     <!-- End Formulas -->

@@ -155,9 +155,7 @@
       <p>
         <span id="greetings"></span> <br>
         I greet you this day,
-        <script>
-          document.write(Date() + ".");
-        </script>
+        <span id="user-datetime"></span>
         <br>
         These are the solutions to the CSEC Mathematics Paper 01 multiple-choice questions. <br>
         Please review the Formulas, rules/laws, and theorems on the website for each topic as applicable. <br>
@@ -225,8 +223,24 @@
     <!-- Formula Sheet -->
     <div class="w3-container w3-padding-32" id="formulaSheet">
       <div class="w3-row-padding">
-        <h5>Formula Sheet: List of Formulae</h5>
-        <object data="FormulaSheet.pdf" width="1200" height="700"></object>
+        <h5>CSEC Mathematics Formula Sheet (List of Formulae)</h5>
+        <p>
+          View the CSEC Mathematics formula sheet below or
+          <a href="FormulaSheet.pdf" target="_blank" rel="noopener noreferrer">
+            open or download FormulaSheet.pdf in a new tab
+          </a>.
+        </p>
+
+        <object data="FormulaSheet.pdf" type="application/pdf"
+          aria-label="CSEC Additional Mathematics Formula Sheet PDF"
+          style="width: 100%; max-width: 100%; height: 75vh; min-height: 480px; border: 1px solid #ccc;">
+          <p>
+            Inline PDF preview is not supported on this device.
+            <a href="FormulaSheet.pdf" target="_blank" rel="noopener noreferrer">
+              Download or view FormulaSheet.pdf
+            </a>.
+          </p>
+        </object>
       </div>
     </div>
     <!-- End Formula Sheet -->
